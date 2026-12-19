@@ -25,7 +25,7 @@
   - [ReadMe](https://github.com/hibbitts-design/docsify-this-multiple-page-course-site/blob/main/README.md)
 
 <form action="https://github.com/hibbitts-design/docsify-open-course-starter-kit/generate" target="_blank">
-  <input type="submit" value="Use this Template on GitHub" style="cursor: pointer;margin-top:12px;padding:6px;width:250px;background-color:var(--color-bg);border:1px solid var(--link-color);border-radius:.25rem;color:var(--link-color);display:inline-block;font-family:inherit;text-align:center;text-decoration:none;font-size:16px;-webkit-text-size-adjust:none;mso-hide:all;" />
+  <input type="submit" value="Use this Template on GitHub" class="template-button" />
 </form>
 
 or <a href="https://docsify-site-starter.hibbittsdesign.org/#kind=course&site=docsify-this" target="_blank" rel="noopener" style="color: var(--link-color);">create your own with Docsify Site Starter →</a>
